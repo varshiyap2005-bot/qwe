@@ -1,0 +1,3 @@
+This is a new file
+it contains text
+Appending some more text in the file 
